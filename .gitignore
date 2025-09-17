@@ -1,0 +1,50 @@
+#----------------------------------------------------------------------#
+# Global ignores
+#----------------------------------------------------------------------#
+# Operating System files
+.DS_Store
+.env
+.env.local
+.vscode/
+
+#----------------------------------------------------------------------#
+# Backend (Spring Boot / IntelliJ) ignores
+#----------------------------------------------------------------------#
+/spring-ai-demo/target/
+/spring-ai-demo/build/
+/spring-ai-demo/.gradle/
+/spring-ai-demo/gradle/
+/spring-ai-demo/*.iml
+
+# IntelliJ IDEA files
+.idea/
+*.iws
+*.iml
+*.ipr
+.project
+.classpath
+.settings/
+
+# Log files
+*.log
+
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+#----------------------------------------------------------------------#
+# Frontend (React / VS Code) ignores
+#----------------------------------------------------------------------#
+/frontend/node_modules/
+/frontend/dist/
+/frontend/build/
+/frontend/package-lock.json
+
+# Test coverage
+/frontend/coverage/

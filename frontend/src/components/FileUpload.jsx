@@ -192,6 +192,7 @@ const styles = {
     background: "#1e1e1e",
     borderRadius: "10px",
     border: "1px solid #444",
+    width: "100%",
   },
   resultTitle: {
     marginBottom: "10px",
